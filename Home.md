@@ -1,0 +1,3 @@
+YMR.ComplexBody is plugin for [Duality](https://github.com/AdamsLair/duality), and AWESOME 2D framework for .Net.
+It allows to create and edit complex physic shapes.
+<div style='position:relative;padding-bottom:66%'><iframe src='https://gfycat.com/ifr/WideeyedUnsteadyArkshell' frameborder='0' scrolling='no' width='100%' height='100%' style='position:absolute;top:0;left:0;' allowfullscreen></iframe></div>
